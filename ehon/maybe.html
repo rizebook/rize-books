@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0">
+
+<title>もしかしたら maybe｜絵本　あらすじと紹介｜ライツ書房</title>
+
+<link rel="stylesheet" href="detail.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP&display=swap"
+      rel="stylesheet">
+
+<meta name="description"
+      content=" コビ・ヤマダ 作、ガブリエラ・バロウチ 絵、前田 まゆみ 翻訳 『もしかしたら maybe』の紹介ページです。
+      あらすじや感想を、ライツ書房店主の視点で紹介しています。">
+
+<link rel="canonical" href="https://rizebook.github.io/rize-books/ehon/maybe.html">
+
+</head>
+
+<body>
+
+<div class="detail-page">
+
+
+<div class="page-header">
+
+    <h1>
+        絵本　よんでみた
+    </h1>
+
+    <p>
+        たくさんの絵本の中で 
+        たまたま読んでみて 
+        印象に残った絵本を紹介します
+    </p>
+
+</div>
+
+
+<div class="top-back-link">
+        <a href="https://rizebook.github.io/rize-books/">
+        ← ライツ書房の絵本の本棚へ戻る</a>
+</div>
+<br>
+
+
+    <h1 class="book-title">
+        もしかしたら maybe
+    </h1>
+
+
+
+    <div class="book-info">
+
+        <div class="book-cover">
+
+            <img src="images/maybe.jpg">
+
+        </div>
+
+
+
+        <div class="book-data">
+
+            <div class="data-row">
+                <span>作者</span>
+                コビ・ヤマダ
+            </div>
+
+            <div class="data-row">
+                <span>絵</span>
+                ガブリエラ・バロウチ
+            </div>
+
+            <div class="data-row">
+                <span>訳</span>
+               前田 まゆみ
+            </div>
+
+            <div class="data-row">
+                <span>原作国</span>
+                アメリカ
+            </div>
+
+            <div class="data-row">
+                <span>出版社</span>
+                パイインターナショナル
+            </div>
+
+            <div class="data-row">
+                <span>出版年</span>
+                2020年
+            </div>
+
+            <div class="data-row">
+                <span>大きさ</span>
+                縦27cm、横20cm、厚み1cm            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="story-box">
+
+        <div class="story-title">
+            あらすじ
+        </div>
+
+        <p>
+            もしかしたら、あなたにはほかの誰にもできないことが出来るかもしれない。<br>あんなこともこんなことも出来るかもしれない。<br>無限の可能性と勇気を与えてくれる絵本です。<br>
+主人公の女の子とブタのあかちゃんが、あなたの中の眠る無限の可能性を教えてくれます。
+            
+        </p>
+
+    </div>
+
+
+    <div class="comment-box">
+
+        <div class="comment-title">
+            ひとこと
+        </div>
+
+        <p>
+            まず目に留まったのは、夜空を見つめる女の子とブタの赤ちゃんが描かれた、美しい表紙でした。子ども向けの絵本としては珍しい、幻想的でとても美しい表紙です。<br>
+そして読み進めるうちに、どんどんとこの絵本の「maybe」の世界に引き込まれていきます。<br>
+読み終えたとき、無限の勇気と自信を与えてくれる、不思議な魅力を持った一冊だと感じました。<br>絵も本当に美しいです。
+        </p>
+
+    </div>
+
+<br>
+<br>
+<br>
+<br>
+
+
+
+    <div class="shop-link">
+
+        <a
+            href="https://www.amazon.co.jp/dp/4756254462"
+            target="_blank">
+
+            この絵本をAmazonで購入する
+
+
+        </a>
+
+    </div>
+
+
+
+    <div class="back-link">
+
+        <a href="https://rizebook.github.io/rize-books/">
+            ← ライツ書房の絵本の本棚へ戻る
+        </a>
+
+    </div>
+
+</div>
+
+
+<audio
+    id="bgm"
+    loop>
+
+    <source
+        src="../audio/bgm001.mp3"
+        type="audio/mpeg">
+
+</audio>
+
+
+
+<button id="bgm-button">
+    ♪ BGM ON
+</button>
+
+
+
+<script>
+
+const button =
+document.getElementById("bgm-button");
+
+const bgm =
+document.getElementById("bgm");
+
+bgm.volume = 0.15;
+
+
+
+let playing =
+localStorage.getItem("bgmPlaying")
+=== "true";
+
+
+
+if(playing){
+
+    bgm.play();
+
+    button.textContent =
+    "♪ BGM OFF";
+
+}else{
+
+    button.textContent =
+    "♪ BGM ON";
+}
+
+
+
+button.onclick = () => {
+
+    if(!playing){
+
+        bgm.play();
+
+        button.textContent =
+        "♪ BGM OFF";
+
+        localStorage.setItem(
+            "bgmPlaying",
+            "true"
+        );
+
+    }else{
+
+        bgm.pause();
+
+        button.textContent =
+        "♪ BGM ON";
+
+        localStorage.setItem(
+            "bgmPlaying",
+            "false"
+        );
+    }
+
+    playing = !playing;
+};
+
+</script>
+
+<script data-goatcounter="https://rizebooks.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+
+
+</body>
+
+</html>
